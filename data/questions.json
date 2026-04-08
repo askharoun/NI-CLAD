@@ -1,0 +1,1028 @@
+[
+  {
+    "id": 1,
+    "prompt": "Where can a VI be documented so that the description appears in the Show Context\nHelp popup window?",
+    "choices": {
+      "A": "In the VI Properties Documentation window",
+      "B": "Typing in the Show Context Help window",
+      "C": "Creating a free label on the front panel",
+      "D": "Editing the LabVIEW help files"
+    },
+    "correctAnswers": [
+      "A"
+    ],
+    "isMultiSelect": false,
+    "sharedWith": [],
+    "sourceFolder": "1",
+    "hasVisualAid": false,
+    "images": {
+      "originalScan": "/assets/questions/1/1.png",
+      "diagram": null,
+      "support": [],
+      "choiceImages": {}
+    }
+  },
+  {
+    "id": 2,
+    "prompt": "Can a wire be used to pass data between loops that are intended to run in parallel?",
+    "choices": {
+      "A": "Yes",
+      "B": "No",
+      "C": "",
+      "D": ""
+    },
+    "correctAnswers": [
+      "B"
+    ],
+    "isMultiSelect": false,
+    "sharedWith": [],
+    "sourceFolder": "2",
+    "hasVisualAid": true,
+    "images": {
+      "originalScan": "/assets/questions/2/2.png",
+      "diagram": null,
+      "support": [],
+      "choiceImages": {}
+    }
+  },
+  {
+    "id": 3,
+    "prompt": "Which of the following describes a Tab Control?",
+    "choices": {
+      "A": "A control that outputs ASCII values equal to the selected tab label",
+      "B": "A type of enumerated control",
+      "C": "A control that outputs a cluster of the controls / indicators on the tabs",
+      "D": "A controls that outputs the tab order of the controls on the front panel"
+    },
+    "correctAnswers": [
+      "B"
+    ],
+    "isMultiSelect": false,
+    "sharedWith": [],
+    "sourceFolder": "3",
+    "hasVisualAid": false,
+    "images": {
+      "originalScan": "/assets/questions/3/3.png",
+      "diagram": null,
+      "support": [],
+      "choiceImages": {}
+    }
+  },
+  {
+    "id": 4,
+    "prompt": "Which server must be started before running DataSocket VIs",
+    "choices": {
+      "A": "HTTP server",
+      "B": "DataSocket server",
+      "C": "FTP server",
+      "D": "OPC server"
+    },
+    "correctAnswers": [
+      "B"
+    ],
+    "isMultiSelect": false,
+    "sharedWith": [],
+    "sourceFolder": "4",
+    "hasVisualAid": false,
+    "images": {
+      "originalScan": "/assets/questions/4/4.png",
+      "diagram": null,
+      "support": [],
+      "choiceImages": {}
+    }
+  },
+  {
+    "id": 5,
+    "prompt": "A coercion dot indicates that:",
+    "choices": {
+      "A": "The data types are consistent",
+      "B": "A polymorphic operation will be performed on the data",
+      "C": "A data buffer is created to handle data conversion",
+      "D": "Data values are being coerced because they are out of range"
+    },
+    "correctAnswers": [
+      "C"
+    ],
+    "isMultiSelect": false,
+    "sharedWith": [],
+    "sourceFolder": "5",
+    "hasVisualAid": false,
+    "images": {
+      "originalScan": "/assets/questions/5/5.png",
+      "diagram": null,
+      "support": [],
+      "choiceImages": {}
+    }
+  },
+  {
+    "id": 6,
+    "prompt": "Which of the following statements is true about the following block diagram?",
+    "choices": {
+      "A": "The loop will execute once and the iteration terminal,\n, will output a value\nof one",
+      "B": "The loop will execute once and the iteration terminal,\n, will output a value\nof zero",
+      "C": "The loop will execute infinitely and the program will have to be aborted",
+      "D": "The loop will not execute and the iteration terminal,\n, will return a null\nvalue"
+    },
+    "correctAnswers": [
+      "C"
+    ],
+    "isMultiSelect": false,
+    "sharedWith": [],
+    "sourceFolder": "6",
+    "hasVisualAid": true,
+    "images": {
+      "originalScan": "/assets/questions/6/6.png",
+      "diagram": "/assets/questions/6/diagram.png",
+      "support": [
+        {
+          "id": "helper",
+          "label": "helper",
+          "path": "/assets/questions/6/helper.png"
+        }
+      ],
+      "choiceImages": {}
+    }
+  },
+  {
+    "id": 7,
+    "prompt": "Which of the following cannot be used to transfer data?",
+    "choices": {
+      "A": "Semaphores",
+      "B": "Queues",
+      "C": "Notifiers",
+      "D": "Local variables"
+    },
+    "correctAnswers": [
+      "A"
+    ],
+    "isMultiSelect": false,
+    "sharedWith": [],
+    "sourceFolder": "7",
+    "hasVisualAid": false,
+    "images": {
+      "originalScan": "/assets/questions/7/7.png",
+      "diagram": null,
+      "support": [],
+      "choiceImages": {}
+    }
+  },
+  {
+    "id": 8,
+    "prompt": "Which of the following terminals controls how many times a For loop executes?",
+    "choices": {
+      "A": "",
+      "B": "",
+      "C": "",
+      "D": ""
+    },
+    "correctAnswers": [
+      "D"
+    ],
+    "isMultiSelect": false,
+    "sharedWith": [],
+    "sourceFolder": "8",
+    "hasVisualAid": true,
+    "images": {
+      "originalScan": "/assets/questions/8/8.png",
+      "diagram": null,
+      "support": [
+        {
+          "id": "a",
+          "label": "A",
+          "path": "/assets/questions/8/a.png"
+        },
+        {
+          "id": "i",
+          "label": "i",
+          "path": "/assets/questions/8/i.png"
+        },
+        {
+          "id": "n",
+          "label": "N",
+          "path": "/assets/questions/8/n.png"
+        },
+        {
+          "id": "refresh",
+          "label": "refresh",
+          "path": "/assets/questions/8/refresh.png"
+        }
+      ],
+      "choiceImages": {}
+    }
+  },
+  {
+    "id": 9,
+    "prompt": "You have a control on the front panel of a VI and you need to modify one of its\nproperties at run time. Which of the following is the best approach you would take?",
+    "choices": {
+      "A": "Create an implicit property node and select the property to modify",
+      "B": "Create a control reference, pass the reference to a property node and select the\nproperty to modify",
+      "C": "Create a linked shared variable and select the property to modify the property",
+      "D": "Create a local variable and select the property to modify"
+    },
+    "correctAnswers": [
+      "A"
+    ],
+    "isMultiSelect": false,
+    "sharedWith": [],
+    "sourceFolder": "9",
+    "hasVisualAid": false,
+    "images": {
+      "originalScan": "/assets/questions/9/9.png",
+      "diagram": null,
+      "support": [],
+      "choiceImages": {}
+    }
+  },
+  {
+    "id": 10,
+    "prompt": "Formula nodes accept which of the following operations?",
+    "choices": {
+      "A": "Basic programming language instructions Input and Print",
+      "B": "Embedding of SubVIs within the Formula Node",
+      "C": "Pre and post increment (++) and decrement (--) as in the C language",
+      "D": "The use of nested Formula Node structures"
+    },
+    "correctAnswers": [
+      "C"
+    ],
+    "isMultiSelect": false,
+    "sharedWith": [],
+    "sourceFolder": "10",
+    "hasVisualAid": false,
+    "images": {
+      "originalScan": "/assets/questions/10/10.png",
+      "diagram": null,
+      "support": [],
+      "choiceImages": {}
+    }
+  },
+  {
+    "id": 11,
+    "prompt": "Which of the following is the best method to update an indicator on the front panel?",
+    "choices": {
+      "A": "Use a Value property node",
+      "B": "Wire directly to the indicator terminal",
+      "C": "Use a local variable",
+      "D": "Use a functional global variable"
+    },
+    "correctAnswers": [
+      "B"
+    ],
+    "isMultiSelect": false,
+    "sharedWith": [],
+    "sourceFolder": "11",
+    "hasVisualAid": false,
+    "images": {
+      "originalScan": "/assets/questions/11/11.png",
+      "diagram": null,
+      "support": [],
+      "choiceImages": {}
+    }
+  },
+  {
+    "id": 12,
+    "prompt": "Which of the following functions assembles Cluster elements by their owned labels?",
+    "choices": {
+      "A": "Unbundle by Name",
+      "B": "Unbundle",
+      "C": "Bundle by Name",
+      "D": "Bundle"
+    },
+    "correctAnswers": [
+      "C"
+    ],
+    "isMultiSelect": false,
+    "sharedWith": [],
+    "sourceFolder": "12",
+    "hasVisualAid": false,
+    "images": {
+      "originalScan": "/assets/questions/12/12.png",
+      "diagram": null,
+      "support": [],
+      "choiceImages": {}
+    }
+  },
+  {
+    "id": 13,
+    "prompt": "What is the output of the Build Array function in the following block diagram when\nConcatenate Inputs is selected?",
+    "choices": {
+      "A": "1-D Array of {1, -4, 3, 7, -2, 6}",
+      "B": "1-D Array of {1, 7, -4, -2, 3, 6}",
+      "C": "2-D Array of {{1, -4, 3, 0}, {7, -2, 6}}",
+      "D": "2-D Array of {{1, -4, 3}, {7, -2, 6}}"
+    },
+    "correctAnswers": [
+      "A"
+    ],
+    "isMultiSelect": false,
+    "sharedWith": [],
+    "sourceFolder": "13",
+    "hasVisualAid": true,
+    "images": {
+      "originalScan": "/assets/questions/13/13.png",
+      "diagram": "/assets/questions/13/diagram.png",
+      "support": [],
+      "choiceImages": {}
+    }
+  },
+  {
+    "id": 14,
+    "prompt": "What is the output of the Initialize Array function after the following code has\nexecuted?",
+    "choices": {
+      "A": "1-D Array of {3, 3, 3, 3}",
+      "B": "1-D Array of {4, 4, 4}",
+      "C": "1-D Array of {3, 4}",
+      "D": "1-D Array of {4, 3}"
+    },
+    "correctAnswers": [
+      "A"
+    ],
+    "isMultiSelect": false,
+    "sharedWith": [],
+    "sourceFolder": "14",
+    "hasVisualAid": true,
+    "images": {
+      "originalScan": "/assets/questions/14/14.png",
+      "diagram": "/assets/questions/14/diagram.png",
+      "support": [],
+      "choiceImages": {}
+    }
+  },
+  {
+    "id": 15,
+    "prompt": "What is one disadvantage of using the State Machine VI architecture?",
+    "choices": {
+      "A": "A State Machine can only traverse states in order",
+      "B": "If two state changes occur at the same time, only the first state change will be\nhandled and the second will be lost",
+      "C": "The diagram becomes significantly larger when changing from a general\narchitecture to a State Machine",
+      "D": "State Machines cannot acquire data or use DAQ functions"
+    },
+    "correctAnswers": [
+      "B"
+    ],
+    "isMultiSelect": false,
+    "sharedWith": [],
+    "sourceFolder": "15",
+    "hasVisualAid": false,
+    "images": {
+      "originalScan": "/assets/questions/15/15.png",
+      "diagram": null,
+      "support": [],
+      "choiceImages": {}
+    }
+  },
+  {
+    "id": 16,
+    "prompt": "What is the best method to stop a While loop on an error condition?",
+    "choices": {
+      "A": "Compare the Status boolean of an error cluster with a constant and wire it to\nthe Stop terminal",
+      "B": "Connect the error wire directly to the Stop terminal",
+      "C": "Create an Event structure to handle the error event",
+      "D": "Use the Error Handler VI to automatically handle the error"
+    },
+    "correctAnswers": [
+      "B"
+    ],
+    "isMultiSelect": false,
+    "sharedWith": [],
+    "sourceFolder": "16",
+    "hasVisualAid": false,
+    "images": {
+      "originalScan": "/assets/questions/16/16.png",
+      "diagram": null,
+      "support": [],
+      "choiceImages": {}
+    }
+  },
+  {
+    "id": 17,
+    "prompt": "What mechanical action of a Boolean would you use to mimic a button on a Windows\ndialog?",
+    "choices": {
+      "A": "Switch Until Released",
+      "B": "Switch When Released",
+      "C": "Latch Until Released",
+      "D": "Latch When Released"
+    },
+    "correctAnswers": [
+      "B"
+    ],
+    "isMultiSelect": false,
+    "sharedWith": [],
+    "sourceFolder": "17",
+    "hasVisualAid": false,
+    "images": {
+      "originalScan": "/assets/questions/17/17.png",
+      "diagram": null,
+      "support": [],
+      "choiceImages": {}
+    }
+  },
+  {
+    "id": 18,
+    "prompt": "Which combination of words correctly completes the following statement?\n\nUnlike __________, which display an entire waveform that overwrites the data\nalready stored, ___________ update periodically and maintain a history of the\ndata previously stored.",
+    "choices": {
+      "A": "Graphs; Charts",
+      "B": "Charts; Plots",
+      "C": "Plots; Graphs",
+      "D": "Charts; Graphs"
+    },
+    "correctAnswers": [
+      "A"
+    ],
+    "isMultiSelect": false,
+    "sharedWith": [],
+    "sourceFolder": "18",
+    "hasVisualAid": false,
+    "images": {
+      "originalScan": "/assets/questions/18/18.png",
+      "diagram": null,
+      "support": [],
+      "choiceImages": {}
+    }
+  },
+  {
+    "id": 19,
+    "prompt": "In what instance would you use the Probe tool rather than Highlight Execution?",
+    "choices": {
+      "A": "To see the flow of data",
+      "B": "To see the value of a wire in real-time",
+      "C": "To look into a SubVI, as the process is running",
+      "D": "To slowdown the VI and show data values in wires"
+    },
+    "correctAnswers": [
+      "B"
+    ],
+    "isMultiSelect": false,
+    "sharedWith": [],
+    "sourceFolder": "19",
+    "hasVisualAid": false,
+    "images": {
+      "originalScan": "/assets/questions/19/19.png",
+      "diagram": null,
+      "support": [],
+      "choiceImages": {}
+    }
+  },
+  {
+    "id": 20,
+    "prompt": "You customize a control, select Control from the Type Def. Status pull-down menu,\nand save the control as a .ctl file. You then use an instance of the custom control on\nyour front panel window. If you open the .ctl file and modify the control, does the\ncontrol on the front panel window change?",
+    "choices": {
+      "A": "Yes",
+      "B": "No",
+      "C": "",
+      "D": ""
+    },
+    "correctAnswers": [
+      "B"
+    ],
+    "isMultiSelect": false,
+    "sharedWith": [],
+    "sourceFolder": "20",
+    "hasVisualAid": true,
+    "images": {
+      "originalScan": "/assets/questions/20/20.png",
+      "diagram": null,
+      "support": [],
+      "choiceImages": {}
+    }
+  },
+  {
+    "id": 21,
+    "prompt": "You develop a SubVI that only outputs a value and need to use this SubVI in a\n(calling) VI. Which of the following is the best way to enforce dataflow to control the\nexecution of the SubVI?",
+    "choices": {
+      "A": "Use the SubVI in a Sequence structure",
+      "B": "Modify the SubVI to have dummy inputs that can be used from the calling VI",
+      "C": "Modify the SubVI to have Error clusters that can be used from the calling VI",
+      "D": "Modify the SubVI to have a global variable and use it from the calling VI"
+    },
+    "correctAnswers": [
+      "C"
+    ],
+    "isMultiSelect": false,
+    "sharedWith": [],
+    "sourceFolder": "21",
+    "hasVisualAid": false,
+    "images": {
+      "originalScan": "/assets/questions/21/21.png",
+      "diagram": null,
+      "support": [],
+      "choiceImages": {}
+    }
+  },
+  {
+    "id": 22,
+    "prompt": "What is the value in Shift Register Answer after the following code has executed?",
+    "choices": {
+      "A": "16",
+      "B": "24",
+      "C": "32",
+      "D": "10"
+    },
+    "correctAnswers": [
+      "C"
+    ],
+    "isMultiSelect": false,
+    "sharedWith": [],
+    "sourceFolder": "22",
+    "hasVisualAid": true,
+    "images": {
+      "originalScan": "/assets/questions/22/22.png",
+      "diagram": "/assets/questions/22/diagram.png",
+      "support": [],
+      "choiceImages": {}
+    }
+  },
+  {
+    "id": 23,
+    "prompt": "Which Chart update mode should be used to draw new data from left to right, then\nclear the chart and draw new data again from left to right?",
+    "choices": {
+      "A": "Strip Chart",
+      "B": "Scope Chart",
+      "C": "Sweep Chart",
+      "D": "Step Chart"
+    },
+    "correctAnswers": [
+      "B"
+    ],
+    "isMultiSelect": false,
+    "sharedWith": [],
+    "sourceFolder": "23",
+    "hasVisualAid": false,
+    "images": {
+      "originalScan": "/assets/questions/23/23.png",
+      "diagram": null,
+      "support": [],
+      "choiceImages": {}
+    }
+  },
+  {
+    "id": 24,
+    "prompt": "Which of the following illustrates an advantage of a global variable over a local\nvariable?",
+    "choices": {
+      "A": "A global variable can pass data between two independent VIs running\nsimultaneously",
+      "B": "Only the global variable can pass array data, local variables cannot",
+      "C": "Global variables follow the dataflow model, and therefore cannot cause race\nconditions",
+      "D": "Global variables do not require owned labels to operate"
+    },
+    "correctAnswers": [
+      "A"
+    ],
+    "isMultiSelect": false,
+    "sharedWith": [],
+    "sourceFolder": "24",
+    "hasVisualAid": false,
+    "images": {
+      "originalScan": "/assets/questions/24/24.png",
+      "diagram": null,
+      "support": [],
+      "choiceImages": {}
+    }
+  },
+  {
+    "id": 25,
+    "prompt": "Which timing function (VI) is the best choice for timing control logic in applications\nthat run for extended periods of time?",
+    "choices": {
+      "A": "",
+      "B": "",
+      "C": "",
+      "D": ""
+    },
+    "correctAnswers": [
+      "C"
+    ],
+    "isMultiSelect": false,
+    "sharedWith": [],
+    "sourceFolder": "25",
+    "hasVisualAid": true,
+    "images": {
+      "originalScan": "/assets/questions/25/25.png",
+      "diagram": null,
+      "support": [
+        {
+          "id": "format-date",
+          "label": "Format Date",
+          "path": "/assets/questions/25/format-date.png"
+        },
+        {
+          "id": "get-date",
+          "label": "Get Date",
+          "path": "/assets/questions/25/get-date.png"
+        },
+        {
+          "id": "tick-count",
+          "label": "Tick Count",
+          "path": "/assets/questions/25/tick-count.png"
+        },
+        {
+          "id": "wait",
+          "label": "Wait",
+          "path": "/assets/questions/25/wait.png"
+        }
+      ],
+      "choiceImages": {}
+    }
+  },
+  {
+    "id": 26,
+    "prompt": "Under which of the following conditions does a For loop stop executing?",
+    "choices": {
+      "A": "When a true value is present at the conditional terminal and the conditional\nterminal is",
+      "B": "When the value of the iteration terminal,\n, is one less than the value of the\ncount terminal,",
+      "C": "When the value of the iteration terminal,\n, is one more than the value of the\ncount terminal,",
+      "D": "None of the above"
+    },
+    "correctAnswers": [
+      "B"
+    ],
+    "isMultiSelect": false,
+    "sharedWith": [],
+    "sourceFolder": "26",
+    "hasVisualAid": true,
+    "images": {
+      "originalScan": "/assets/questions/26/26.png",
+      "diagram": null,
+      "support": [
+        {
+          "id": "i",
+          "label": "i",
+          "path": "/assets/questions/26/i.png"
+        },
+        {
+          "id": "n",
+          "label": "N",
+          "path": "/assets/questions/26/n.png"
+        },
+        {
+          "id": "stop",
+          "label": "stop",
+          "path": "/assets/questions/26/stop.png"
+        }
+      ],
+      "choiceImages": {}
+    }
+  },
+  {
+    "id": 27,
+    "prompt": "You are inputting data that represents a circle. The circle data includes an x position,\na y position, and a radius. All three pieces of data are double-precision. In the future,\nyou might need to store the color of the circle, represented as an integer. How should\nyou represent the circle on your front panel window?",
+    "choices": {
+      "A": "Three separate controls for the two positions and the radius.",
+      "B": "A cluster containing all of the data.",
+      "C": "A type definition containing a cluster.",
+      "D": "An array with three elements."
+    },
+    "correctAnswers": [
+      "C"
+    ],
+    "isMultiSelect": false,
+    "sharedWith": [
+      28
+    ],
+    "sourceFolder": "27 & 28",
+    "hasVisualAid": false,
+    "images": {
+      "originalScan": "/assets/questions/27-28/27-28.png",
+      "diagram": null,
+      "support": [],
+      "choiceImages": {}
+    }
+  },
+  {
+    "id": 28,
+    "prompt": "Which of the following will cause an event to be captured by the LabVIEW Event\nStructure?",
+    "choices": {
+      "A": "Changing a value on a Front Panel control via a mouse click",
+      "B": "Update of a Front Panel control using a property node",
+      "C": "Programmatic update of a Front Panel control via a control reference",
+      "D": "Using VI Server to update a Front Panel control"
+    },
+    "correctAnswers": [
+      "A"
+    ],
+    "isMultiSelect": false,
+    "sharedWith": [
+      27
+    ],
+    "sourceFolder": "27 & 28",
+    "hasVisualAid": false,
+    "images": {
+      "originalScan": "/assets/questions/27-28/27-28.png",
+      "diagram": null,
+      "support": [],
+      "choiceImages": {}
+    }
+  },
+  {
+    "id": 29,
+    "prompt": "Which of the following does not conform to data flow programming paradigm?",
+    "choices": {
+      "A": "Shift Registers",
+      "B": "Tunnels",
+      "C": "SubVIs",
+      "D": "Local Variables"
+    },
+    "correctAnswers": [
+      "D"
+    ],
+    "isMultiSelect": false,
+    "sharedWith": [
+      30
+    ],
+    "sourceFolder": "29 & 30",
+    "hasVisualAid": false,
+    "images": {
+      "originalScan": "/assets/questions/29-30/29-30.png",
+      "diagram": null,
+      "support": [],
+      "choiceImages": {}
+    }
+  },
+  {
+    "id": 30,
+    "prompt": "You must store data that other engineers must analyze with Microsoft Excel. Which\nfile storage format should you use?",
+    "choices": {
+      "A": "Tab-delimited ASCII",
+      "B": "Custom binary format",
+      "C": "TDM",
+      "D": "Datalog"
+    },
+    "correctAnswers": [
+      "A"
+    ],
+    "isMultiSelect": false,
+    "sharedWith": [
+      29
+    ],
+    "sourceFolder": "29 & 30",
+    "hasVisualAid": false,
+    "images": {
+      "originalScan": "/assets/questions/29-30/29-30.png",
+      "diagram": null,
+      "support": [],
+      "choiceImages": {}
+    }
+  },
+  {
+    "id": 31,
+    "prompt": "What is the result of the following Array addition?",
+    "choices": {
+      "A": "1-D Array of {80, 20, 40, 10, -60}",
+      "B": "1-D Array of {120, 30, -60}",
+      "C": "1-D Array of {120, 30}",
+      "D": "2-D Array of {{120, 90, 20}, {60, 30, -40}}"
+    },
+    "correctAnswers": [
+      "C"
+    ],
+    "isMultiSelect": false,
+    "sharedWith": [],
+    "sourceFolder": "31",
+    "hasVisualAid": true,
+    "images": {
+      "originalScan": "/assets/questions/31/31.png",
+      "diagram": "/assets/questions/31/diagram.png",
+      "support": [],
+      "choiceImages": {}
+    }
+  },
+  {
+    "id": 32,
+    "prompt": "Which of the following statements is false?",
+    "choices": {
+      "A": "A SubVI connector pane defines where to wire inputs and outputs",
+      "B": "The color of a SubVI connector pane terminal matches the data type it is\nconnected to",
+      "C": "You must have an icon/connector to use a SubVI",
+      "D": "A SubVI icon can be edited from the functions palette"
+    },
+    "correctAnswers": [
+      "D"
+    ],
+    "isMultiSelect": false,
+    "sharedWith": [
+      33
+    ],
+    "sourceFolder": "32 & 33",
+    "hasVisualAid": false,
+    "images": {
+      "originalScan": "/assets/questions/32-33/32-33.png",
+      "diagram": null,
+      "support": [],
+      "choiceImages": {}
+    }
+  },
+  {
+    "id": 33,
+    "prompt": "The most efficient method for creating an array is:",
+    "choices": {
+      "A": "Using a For loop with Auto-indexing",
+      "B": "Placing a build array function in a While loop",
+      "C": "Initializing an array and then replacing elements in a While loop",
+      "D": "Using a While loop with Auto-Indexing"
+    },
+    "correctAnswers": [
+      "A"
+    ],
+    "isMultiSelect": false,
+    "sharedWith": [
+      32
+    ],
+    "sourceFolder": "32 & 33",
+    "hasVisualAid": false,
+    "images": {
+      "originalScan": "/assets/questions/32-33/32-33.png",
+      "diagram": null,
+      "support": [],
+      "choiceImages": {}
+    }
+  },
+  {
+    "id": 34,
+    "prompt": "The following block diagram represents which common type of VI architecture?",
+    "choices": {
+      "A": "Multiple Case Structure VI",
+      "B": "General VI",
+      "C": "State Machine VI",
+      "D": "Parallel Loop VI"
+    },
+    "correctAnswers": [
+      "C"
+    ],
+    "isMultiSelect": false,
+    "sharedWith": [],
+    "sourceFolder": "34",
+    "hasVisualAid": true,
+    "images": {
+      "originalScan": "/assets/questions/34/34.png",
+      "diagram": "/assets/questions/34/diagram.png",
+      "support": [],
+      "choiceImages": {}
+    }
+  },
+  {
+    "id": 35,
+    "prompt": "Which of the following statements is true about the iteration terminal",
+    "choices": {
+      "A": "It returns the number of times the loop has executed",
+      "B": "It returns the number of times the loop has executed, plus one",
+      "C": "It returns the number of times the loop has executed, minus one",
+      "D": "It returns a constant number"
+    },
+    "correctAnswers": [
+      "C"
+    ],
+    "isMultiSelect": false,
+    "sharedWith": [],
+    "sourceFolder": "35",
+    "hasVisualAid": true,
+    "images": {
+      "originalScan": "/assets/questions/35/35.png",
+      "diagram": null,
+      "support": [
+        {
+          "id": "i",
+          "label": "i",
+          "path": "/assets/questions/35/i.png"
+        }
+      ],
+      "choiceImages": {}
+    }
+  },
+  {
+    "id": 36,
+    "prompt": "Which block diagram would generate the following front panel?",
+    "choices": {
+      "A": "",
+      "B": "",
+      "C": "",
+      "D": ""
+    },
+    "correctAnswers": [
+      "A"
+    ],
+    "isMultiSelect": false,
+    "sharedWith": [],
+    "sourceFolder": "36",
+    "hasVisualAid": true,
+    "images": {
+      "originalScan": "/assets/questions/36/36.png",
+      "diagram": "/assets/questions/36/diagram.png",
+      "support": [],
+      "choiceImages": {
+        "A": "/assets/questions/36/option-a.png",
+        "B": "/assets/questions/36/option-b.png",
+        "C": "/assets/questions/36/option-c.png",
+        "D": "/assets/questions/36/option-d.png"
+      }
+    }
+  },
+  {
+    "id": 37,
+    "prompt": "Which of the following Block Diagrams could produce this result in Waveform\nGraph?",
+    "choices": {
+      "A": "",
+      "B": "",
+      "C": "",
+      "D": ""
+    },
+    "correctAnswers": [
+      "A"
+    ],
+    "isMultiSelect": false,
+    "sharedWith": [],
+    "sourceFolder": "37",
+    "hasVisualAid": true,
+    "images": {
+      "originalScan": "/assets/questions/37/37.png",
+      "diagram": "/assets/questions/37/diagram.png",
+      "support": [],
+      "choiceImages": {
+        "A": "/assets/questions/37/option-a.png",
+        "B": "/assets/questions/37/option-b.png",
+        "C": "/assets/questions/37/option-c.png",
+        "D": "/assets/questions/37/option-d.png"
+      }
+    }
+  },
+  {
+    "id": 38,
+    "prompt": "If an input name on the Show Context Help window is in bold for a SubVI, which of\nthe following conditions are true?",
+    "choices": {
+      "A": "Input values must be scalar.",
+      "B": "An input is recommended, but not required.",
+      "C": "An input is required.",
+      "D": "A broken run arrow will result unless the input is wired."
+    },
+    "correctAnswers": [
+      "C",
+      "D"
+    ],
+    "isMultiSelect": true,
+    "sharedWith": [
+      39,
+      40
+    ],
+    "sourceFolder": "38 & 39 & 40",
+    "hasVisualAid": false,
+    "images": {
+      "originalScan": "/assets/questions/38-39-40/38-39-40.png",
+      "diagram": null,
+      "support": [],
+      "choiceImages": {}
+    }
+  },
+  {
+    "id": 39,
+    "prompt": "Which of the following apply to Property Nodes?",
+    "choices": {
+      "A": "Property Nodes allow attributes of front panel objects to be programmatically\nmanipulated.",
+      "B": "Property Nodes can be used to update the values contained in a front panel\nobject.",
+      "C": "More than one Property Node can be used for a single front panel object.",
+      "D": "Property Nodes contained in a SubVI will always cause the front panel to be\nloaded in memory."
+    },
+    "correctAnswers": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "isMultiSelect": true,
+    "sharedWith": [
+      38,
+      40
+    ],
+    "sourceFolder": "38 & 39 & 40",
+    "hasVisualAid": false,
+    "images": {
+      "originalScan": "/assets/questions/38-39-40/38-39-40.png",
+      "diagram": null,
+      "support": [],
+      "choiceImages": {}
+    }
+  },
+  {
+    "id": 40,
+    "prompt": "Which VI memory components are ALWAYS resident for a SubVI?",
+    "choices": {
+      "A": "Data Space",
+      "B": "Front Panel",
+      "C": "Block Diagram",
+      "D": "Code"
+    },
+    "correctAnswers": [
+      "A",
+      "D"
+    ],
+    "isMultiSelect": true,
+    "sharedWith": [
+      38,
+      39
+    ],
+    "sourceFolder": "38 & 39 & 40",
+    "hasVisualAid": false,
+    "images": {
+      "originalScan": "/assets/questions/38-39-40/38-39-40.png",
+      "diagram": null,
+      "support": [],
+      "choiceImages": {}
+    }
+  }
+]
