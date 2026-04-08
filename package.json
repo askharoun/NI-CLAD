@@ -4,8 +4,7 @@
   "private": true,
   "description": "Adaptive CLAD study app built from the NI sample exam assets.",
   "scripts": {
-    "predev": "npm run prepare-data",
-    "prebuild": "npm run clean && npm run prepare-data",
+    "prebuild": "npm run clean",
     "prestart": "npm run build",
     "clean": "node scripts/clean.mjs",
     "dev": "next dev -p 3010",
@@ -22,6 +21,9 @@
   ],
   "author": "",
   "license": "MIT",
+  "engines": {
+    "node": "20.x"
+  },
   "type": "module",
   "dependencies": {
     "framer-motion": "^12.9.2",
